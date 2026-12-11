@@ -9,7 +9,9 @@ const __dirname = path.dirname(__filename);
 
 export default tseslint.config(
     {
-        ignores: ['eslint.config.js', 'node_modules', 'dist'],
+        ignores: ['eslint.config.js', 'node_modules', 'dist']
+    },
+    {
         languageOptions: {
             sourceType: 'module',
             parserOptions: {

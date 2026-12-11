@@ -1,12 +1,4 @@
 {
-    "compilerOptions": {
-        "target": "ESNext",
-        "module": "NodeNext",
-        "moduleResolution": "NodeNext",
-        "strict": true,
-        "esModuleInterop": true,
-        "skipLibCheck": true,
-        "forceConsistentCasingInFileNames": true
-    },
-    "include": ["**/*.ts", "**/*.tsx", "**/*.vue"]
+    "extends": "@tak-ps/plugin/tsconfig.json",
+    "include": ["**/*.ts", "**/*.vue"]
 }

@@ -72,7 +72,7 @@ export default class Test {
             label: 'Sample',
             route: SAMPLE_ROUTE_NAME,
             tooltip: 'Sample',
-            description: 'Sensor Dashboard',
+            description: 'Hello World',
             icon: IconSample
         });
 

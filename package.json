@@ -2,7 +2,7 @@
     "name": "cloudtak-plugin-sample",
     "version": "1.0.0",
     "type": "module",
-    "description": "",
+    "description": "Hello World plugin for CloudTAK",
     "homepage": "https://github.com/dfpc-coe/cloudtak-plugin-sample#readme",
     "bugs": {
         "url": "https://github.com/dfpc-coe/cloudtak-plugin-sample/issues"
@@ -13,19 +13,21 @@
     },
     "license": "ISC",
     "author": "",
-    "main": "index.js",
+    "main": "index.ts",
     "directories": {
         "lib": "lib"
     },
     "scripts": {
-        "test": "echo \"Error: no test specified\" && exit 1",
         "lint": "eslint .",
-        "check": "vue-tsc --noEmit"
+        "check": "vue-tsc --noEmit",
+        "build": "cloudtak-plugin build",
+        "upload": "cloudtak-plugin upload"
     },
     "devDependencies": {
         "@eslint/js": "^10.0.1",
-        "@tak-ps/cloudtak": "file:../CloudTAK/api/web",
-        "@tak-ps/vue-tabler": "^5.0.0",
+        "@tabler/icons-vue": "^3.53.0",
+        "@tak-ps/plugin": "^0.1.0",
+        "@tak-ps/vue-tabler": "^6.0.0",
         "@turf/boolean-point-in-polygon": "^7.3.1",
         "@typescript-eslint/eslint-plugin": "^8.52.0",
         "@typescript-eslint/parser": "^8.52.0",
@@ -36,6 +38,10 @@
         "typescript": "^6.0.2",
         "typescript-eslint": "^8.52.0",
         "vue": "^3.5.26",
+        "vue-router": "^5.5.1",
         "vue-tsc": "^3.2.2"
+    },
+    "dependencies": {
+        "@tak-ps/cloudtak": "^14.4.1"
     }
 }
